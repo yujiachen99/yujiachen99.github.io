@@ -15,6 +15,8 @@ I'm a final-year Ph.D. candidate in the School of Computer Science and Technolog
 My research focuses on **AI4SE**, particularly *large language models for code*, *code intelligence*, and *AI agents for software engineering*.
 
 #  News
+- *2026.12* 💥💥 One Paper "Agentic Dependency Migration: How Far Are We?" is accepted by ICSE 2027!
+- *2026.12* 💥💥 One Paper "Automating Device Driver Migration from C to Rust: A Case Study of Asterinas" is accepted by ICSE-SEIP 2027!
 - *2026.09* 💥💥 One Paper "ASTOR: Multi-Task Code Reinforcement Learning via Utility-Driven Coordination" is accepted by NeurIPS 2026!
 - *2026.09* 💥💥 One Paper "What Makes Effective Knowledge Distillation for Large Language Models in Code Generation?" is accepted by TSE 2026!
 - *2026.08* 💥💥 One Paper "Looks Right, Works Right: A Project-Level Benchmark for Multi-Screen Mobile App Generation" is accepted by EMNLP 2026!

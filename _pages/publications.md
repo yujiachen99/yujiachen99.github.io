@@ -6,6 +6,14 @@ author_profile: true
 show_title: false
 ---
 
+**2027**
+
+- **<font color="#ea6eaf">[ICSE’27]</font>** Agentic Dependency Migration: How Far Are We?  
+**Yujia Chen**, Yuhang Cai, Cuiyun Gao\*, David Lo. The International Conference on Software Engineering (ICSE 2027, CCF-A)
+
+- **<font color="#ea6eaf">[ICSE-SEIP’27]</font>** Automating Device Driver Migration from C to Rust: A Case Study of Asterinas  
+Xiongzheng Guan†, Junjie Yao†, Yuxuan Yang, **Yujia Chen**, Hongliang Tian, Cuiyun Gao\*. The International Conference on Software Engineering (ICSE 2027, CCF-A), Software Engineering in Practice Track. _(† denotes equal contribution)_
+
 **2026**
 
 - **<font color="#ea6eaf">[NeurIPS’26]</font>** ASTOR: Multi-Task Code Reinforcement Learning via Utility-Driven Coordination  
